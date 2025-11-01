@@ -1,0 +1,276 @@
+.products {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0 0 28px;
+  justify-content: center;
+}
+
+.products__more {
+  background-color: #292928;
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 9px;
+  padding: 11.5px 14px;
+  border-radius: 20px;
+  display: block;
+  margin: 0 auto;
+  border: none;
+  cursor: pointer;
+}
+
+.products__item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  height: 296px;
+  padding: 2px;
+  position: relative;
+  max-width: 172px;
+  width: 172px;
+}
+
+.products__img {
+  border-radius: 18px;
+  height: 169px;
+  width: 169px;
+  max-height: 169px;
+  max-width: 169px;
+}
+
+.products__wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.products__price {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.products__info {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 0 5px;
+}
+
+.products__actual {
+  font-size: 16px;
+  line-height: 19px;
+  font-weight: 700;
+  color: #292928;
+  margin: 0;
+}
+
+.products__old {
+  font-size: 10px;
+  line-height: 12px;
+  font-weight: 500;
+  color: rgba(41, 41, 40, 0.3);
+  margin: 0;
+  text-decoration: line-through;
+}
+
+.products__discount {
+  color: #f24131;
+  font-weight: 600;
+  font-size: 10px;
+  line-height: 12px;
+  margin: 0;
+}
+
+.products__title {
+  margin: 0;
+  font-size: 13px;
+  line-height: 15px;
+  font-weight: 400;
+  color: #292928;
+}
+
+.products__btn {
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 14px;
+  color: #292928;
+  border: none;
+  background-color: #f1f1f1;
+  cursor: pointer;
+  border-radius: 20px;
+  font-family: inherit;
+}
+
+.products__balls {
+  display: flex;
+  gap: 3px;
+  position: absolute;
+  top: 184px;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: pointer;
+}
+
+.products__ball {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background-color: rgba(41, 41, 40, 0.3);
+}
+
+.products__ball--active {
+  background-color: #292928;
+}
+
+.products__tags {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  position: absolute;
+  top: 7px;
+  left: 7px;
+}
+
+.products__tag {
+  padding: 4px 8px;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 12px;
+  line-height: 14px;
+  width: fit-content;
+  border-radius: 15px;
+}
+
+.products__icon {
+  position: absolute;
+  top: 8px;
+  right: 10.5px;
+}
+
+.products__icon--filled {
+  color: #fe646f;
+}
+
+@media (min-width: 380px) and (max-width: 420px) {
+  .products__item {
+    max-width: 180px;
+    width: 180px;
+    min-width: 180px;
+  }
+
+  .products__img {
+    min-height: 176px;
+    height: 176px;
+    min-width: 176px;
+    width: 176px;
+    max-width: 176px;
+    max-height: 176px;
+  }
+}
+
+@media (min-width: 440px) and (max-width: 540px) {
+  .products__item {
+    max-width: 205px;
+    width: 205px;
+    min-width: 205px;
+  }
+
+  .products__img {
+    min-height: 197px;
+    height: 197px;
+    min-width: 201px;
+    width: 201px;
+    max-width: 201px;
+    max-height: 201px;
+  }
+}
+
+@media (min-width: 561px) and (max-width: 590px) {
+  .products__item {
+    max-width: 180px;
+    width: 180px;
+    min-width: 180px;
+  }
+
+  .products__img {
+    min-height: 176px;
+    height: 176px;
+    min-width: 176px;
+    width: 176px;
+    max-width: 176px;
+    max-height: 176px;
+  }
+}
+
+@media (min-width: 425px) and (max-width: 439px) {
+  .products__item {
+    max-width: 205px;
+    width: 205px;
+    min-width: 205px;
+  }
+
+  .products__img {
+    min-height: 197px;
+    height: 197px;
+    min-width: 201px;
+    width: 201px;
+    max-width: 201px;
+    max-height: 201px;
+  }
+}
+
+@media (min-width: 600px) {
+  .products__item {
+    max-width: 193px;
+    width: 193px;
+    min-width: 193px;
+  }
+
+  .products__img {
+    min-height: 189px;
+    min-width: 189px;
+    height: 189px;
+    width: 189px;
+  }
+
+  .products {
+    margin: 0 0 22px;
+  }
+
+  .products__actual {
+    font-size: 17px;
+    line-height: 21px;
+  }
+
+  .products__old {
+    font-size: 11px;
+    line-height: 13px;
+  }
+
+  .products__discount {
+    font-size: 11px;
+    line-height: 13px;
+  }
+
+  .products__btn {
+    font-size: 13px;
+    line-height: 15px;
+  }
+
+  .products__title {
+    font-size: 14px;
+    line-height: 16px;
+  }
+}

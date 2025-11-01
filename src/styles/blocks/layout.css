@@ -1,0 +1,11 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+  padding: 2px 5px 0;
+}
+
+.layout--search .main {
+  display: none;
+}

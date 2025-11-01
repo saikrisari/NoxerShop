@@ -1,0 +1,14 @@
+/* Global */
+/* ------------------------------------ */
+@import "global/fonts.css";
+@import "global/reboot.css";
+
+/* Blocks */
+/* ------------------------------------ */
+@import "blocks/header.css";
+@import "blocks/footer.css";
+@import "blocks/main.css";
+@import "blocks//products.css";
+@import "blocks/categories.css";
+@import "blocks/search.css";
+@import "blocks/layout.css";

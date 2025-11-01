@@ -1,0 +1,56 @@
+.main {
+    max-height: fit-content;
+    height: fit-content;
+    overflow: auto;
+}
+
+.main__wrapper {
+    position: relative;
+}
+
+.main__banner {
+    border-radius: 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    position: relative;
+    min-width: 350px;
+    min-height: 140px;
+    width: 100%;
+}
+
+@media (min-width: 425px) and (max-width: 599px) {
+    .main__banner {
+        min-width: 415px;
+        min-height: 166px;
+        width: 100%;
+    }
+}
+
+@media (min-width: 600px) {
+    .main__banner {
+        min-width: 590px;
+        height: 243px;
+        width: 100%;
+    }
+}
+
+.main__balls {
+    display: flex;
+    gap: 3px;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+}
+
+.main__ball {
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.main__ball--active {
+    background-color: #FFFFFF;
+}
